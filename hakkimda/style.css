@@ -3,14 +3,38 @@
 }
 
 body {
-    background-color: #67697a;
+    background-color: #b9bcdd;
     margin: 0;
     font-family: Arial, sans-serif;
 }
 
 .kart {
-    background-color:white;
+    background-color: white;
     padding: 20px;
     margin: 20px;
     border-radius: 8px;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #2e302e;
+    color: white;
+}
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: white;
 }
