@@ -27,7 +27,7 @@ body {
     gap: 20px;
 }
 
-nav a {
+.nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
@@ -36,5 +36,47 @@ nav a {
 .footer {
     text-align: center;
     padding: 20px;
+    color: #2e302e;
+}
+
+.main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+label, input, textarea {
+    display: block;
+}
+
+input, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #2e302e;
     color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
